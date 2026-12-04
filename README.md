@@ -6,7 +6,8 @@
 
 1. Baixe **VigiliaDasBrasas-win-Setup.exe** na versão mais recente.
 2. Execute: o jogo é instalado para o seu usuário, sem pedir administrador, e cria um atalho na área de trabalho.
-3. Pronto. Sempre que você abrir o jogo, ele procura uma versão nova e baixa só o que mudou.
+3. Pronto. Ao abrir o jogo, ele avisa quando há uma versão nova, mostra o que mudou e pergunta se você quer atualizar.
+4. Para desinstalar: Configurações → Aplicativos → Aplicativos instalados → Vigília das Brasas.
 
 > O instalador ainda não é assinado digitalmente; se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
